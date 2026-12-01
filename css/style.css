@@ -212,3 +212,24 @@ footer{
     min-height: 10rem;
     resize: vertical;
 }
+
+.mensaje-carrito-vacio {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-top: 2rem;
+}
+.acciones-carrito {
+    margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+    header,
+    footer {
+        flex-direction: column;
+    }
+
+    .header-nav,
+    .div-logo {
+        margin: 0;
+    }
+}

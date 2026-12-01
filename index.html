@@ -10,11 +10,12 @@
 </head>
 <body>
     <header>
-        <div class="div=logo"><a class="logo" href="./index.html">El Caldero</a></div>
+        <div class="div-logo"><a class="logo" href="./index.html">El Caldero</a></div>
         <nav class="header-nav">
             <ul>
                 <li><a href="./index.html">Inicio</a></li>
                 <li><a href="./pages/contacto.html">Contacto</a></li>
+                <li><a href="./pages/carrito.html" class="carrito-icono">🛒<span id="contador-carrito"></span></a></li>
             </ul>
         </nav>
     </header>
@@ -27,9 +28,9 @@
         </section>
         <section>
             <h2 class="título-productos text-secondary">Pociones disponibles</h2>
-            <div class="contenedor-tarjetas">
-                <article class="card text-dark">
-                    <img src="./images/Poción_Estelar.jpg" alt="imagen: Poción Estelar"/> 
+            <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+                <!-- <article class="card text-dark">
+                    <img src="./img/Poción_Estelar.jpg" alt="imagen: Poción Estelar"/> 
                     <h3>Poción Estelar</h3>
                     <p>Esta poción fue fabricada con fragmentos de estrella. Úsela para pedir deseos.</p>
                     <p>$800.000</p>
@@ -39,24 +40,24 @@
                 </article>
 
                 <article class="card text-dark">
-                    <img src="./images/Poción_Extraplanar.jpg" alt="imagen: Poción Extraplanar"/> 
+                    <img src="./img/Poción_Extraplanar.jpg" alt="imagen: Poción Extraplanar"/> 
                     <h3>Poción Extraplanar</h3>
                     <p>Esta poción es de otro mundo... literalmente. Úsela para teletransportarse a otros planetas.</p>
-                    <p>$1.000.000</p>
+                    <p>$900.000</p>
                     <button class="btn bg-secondary text-dark">
                         Lo quiero
                     </button>
                 </article>
 
                 <article class="card text-dark">
-                    <img src="./images/Set_de_Glamoures.jpg" alt="imagen: Set de Glamoures (x5)"/> 
+                    <img src="./img/Set_de_Glamoures.jpg" alt="imagen: Set de Glamoures (x5)"/> 
                     <h3>Set de Glamoures (x5)</h3>
                     <p>Un set de cinco (5) glamoures. Use cada uno para tomar la forma de otra persona, un animal o hasta un mueble.</p>
                     <p>$560.000</p>
                     <button class="btn bg-secondary text-dark">
                         Lo quiero
                     </button>
-                </article>
+                </article> -->
             </div>
         </section>
     </main>
@@ -64,9 +65,10 @@
         <p>Este sitio es responsabilidad del gremio de arcanos.</p>
         <nav>
             <ul class="footer-list">
-                <li><img src="./images/logo_instagram.png" alt="imagen: Logo Instagram"/></li>
+                <li><img src="./img/logo_instagram.png" alt="imagen: Logo Instagram"/></li>
             </ul>
         </nav>
     </footer>
+    <script src="./js/index.js" type="module"></script>
 </body>
 </html>

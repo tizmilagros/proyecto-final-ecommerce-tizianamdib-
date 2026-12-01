@@ -1,0 +1,20 @@
+[
+    {
+       "id": "1",
+       "nombre": "Poción Estelar",
+       "precio": 800000,
+       "img": "img/Poción_Estelar.jpg" 
+    },
+    {
+       "id": "2",
+       "nombre": "Poción Extraplanar",
+       "precio": 900000,
+       "img": "img/Poción_Extraplanar.jpg" 
+    },
+    {
+       "id": "3",
+       "nombre": "Set de Glamoures (x5)",
+       "precio": 560000,
+       "img": "img/Set_de_Glamoures.jpg" 
+    }
+]
